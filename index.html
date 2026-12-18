@@ -1,0 +1,485 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>قطافي — نظام ذكي لإدارة الأعمال والمؤسسات والفروع</title>
+<meta name="description" content="كم بعنا؟ كم اشترينا؟ كم لنا وكم علينا؟ الجواب في شاشة واحدة. المبيعات والفواتير، المخزون، العملاء، السائقون والرواتب — على الجوال والكمبيوتر.">
+<meta name="theme-color" content="#14110F">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ar_SA">
+<meta property="og:title" content="قطافي — نظام ذكي لإدارة الأعمال والمؤسسات والفروع">
+<meta property="og:description" content="كم بعنا؟ كم اشترينا؟ كم لنا وكم علينا؟ الجواب في شاشة واحدة.">
+<!-- مهم: غيّر رابط og:image و twitter:image إلى رابط صفحتك الفعلي على GitHub Pages (يجب أن يكون رابطاً كاملاً يبدأ بـ https) -->
+<meta property="og:image" content="https://mazenalbshyry.github.io/catalog-/qatafi-landing/assets/preview.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="قطافي — نظام ذكي لإدارة الأعمال والمؤسسات والفروع">
+<meta property="og:site_name" content="قطافي">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://mazenalbshyry.github.io/catalog-/qatafi-landing/assets/preview.jpg">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="assets/icon-192.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="manifest" href="site.webmanifest">
+<meta name="apple-mobile-web-app-title" content="قطافي">
+<meta name="application-name" content="قطافي">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap">
+<style>
+@font-face{font-family:Thmanyah;font-weight:400;font-display:swap;src:url(assets/fonts/thmanyah-400.woff2) format("woff2")}
+@font-face{font-family:Thmanyah;font-weight:500;font-display:swap;src:url(assets/fonts/thmanyah-500.woff2) format("woff2")}
+@font-face{font-family:Thmanyah;font-weight:600 700;font-display:swap;src:url(assets/fonts/thmanyah-600.woff2) format("woff2")}
+
+:root{
+  --ink:oklch(.18 .008 60); --ink2:oklch(.235 .008 60); --ink3:oklch(.3 .008 60);
+  --paper:oklch(.957 .008 85); --card:#fff; --sec:oklch(.925 .01 85);
+  --orange:oklch(.665 .185 42); --orange-d:oklch(.58 .185 40);
+  --tx:var(--ink); --mut:oklch(.44 .01 60);
+  --on:oklch(.975 .005 85); --on-m:oklch(.76 .01 80); --line:oklch(1 0 0 / 12%);
+  --bd:oklch(.88 .012 80); --inp:oklch(.86 .012 80); --bad:oklch(.55 .22 27);
+  --lift:0 30px 60px -30px oklch(.18 .008 60 / 45%);
+  --glow:0 18px 40px -14px oklch(.665 .185 42 / 65%);
+  --ease:cubic-bezier(.2,.7,.2,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:5rem;-webkit-text-size-adjust:100%}
+body{font-family:"IBM Plex Sans Arabic",Thmanyah,system-ui,-apple-system,"Segoe UI",Tahoma,sans-serif;background:var(--paper);color:var(--tx);line-height:1.6;font-size:16px;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+img,svg,video{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button,input{font:inherit;color:inherit}
+button{cursor:pointer;border:0;background:none;text-align:inherit}
+ul,ol{list-style:none}
+h1,h2,h3{font-weight:700}
+:focus-visible{outline:3px solid var(--orange);outline-offset:3px;border-radius:8px}
+.w{width:100%;max-width:72rem;margin-inline:auto;padding-inline:1.25rem}
+.ink{background:var(--ink);color:var(--on)}
+.kick{font-size:.875rem;font-weight:600;color:var(--orange-d)}.ink .kick{color:var(--orange)}
+.h2{font-size:1.875rem;line-height:1.35;margin-top:.75rem}
+.sub{margin-top:1rem;font-size:1.125rem;line-height:1.7;color:var(--mut)}.ink .sub{color:var(--on-m)}
+@media(min-width:640px){.h2{font-size:2.25rem}}
+section{position:relative}
+.pad{padding-block:4rem}@media(min-width:640px){.pad{padding-block:6rem}}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.6rem;height:3.5rem;padding-inline:1.75rem;border-radius:.75rem;font-size:1.125rem;font-weight:700;transition:all .25s var(--ease);white-space:nowrap}
+.btn:active{transform:scale(.97)}
+.btn svg{width:1.25rem;height:1.25rem}
+.btn-p{background:var(--orange);color:#fff;box-shadow:var(--glow)}.btn-p:hover{background:var(--orange-d)}
+.btn-g{border:1px solid var(--line);background:var(--ink2);color:var(--on);font-weight:600}.btn-g:hover{border-color:var(--orange)}
+.btn-g svg{color:var(--orange);fill:currentColor}
+
+/* header */
+.hdr{position:sticky;top:0;z-index:40;border-bottom:1px solid var(--line);background:oklch(.18 .008 60 / 90%);color:var(--on);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px)}
+.hdr .w{display:flex;align-items:center;justify-content:space-between;gap:1rem;height:4rem}
+.logo{display:inline-flex;align-items:center;gap:.65rem}.logo svg{width:2.25rem;height:2.25rem}.logo b{font-size:1.5rem;line-height:1}
+.nav{display:none;gap:1.75rem;font-size:.875rem;font-weight:500;color:var(--on-m)}.nav a:hover{color:var(--on)}
+@media(min-width:768px){.nav{display:flex}}
+.hb{height:2.5rem;padding-inline:1rem;border-radius:.5rem;background:var(--orange);color:#fff;font-weight:700;font-size:.875rem;display:inline-flex;align-items:center;transition:all .2s}.hb:hover{background:var(--orange-d)}.hb:active{transform:scale(.95)}
+
+/* hero */
+.hero{overflow:hidden}
+.pat{position:absolute;inset:0;background:url(assets/pattern-dark.svg) 0 0/520px 520px;opacity:.7;-webkit-mask-image:linear-gradient(to bottom,#000,transparent 85%);mask-image:linear-gradient(to bottom,#000,transparent 85%)}
+.veil{position:absolute;inset:0;background:linear-gradient(to bottom,oklch(.18 .008 60 / 60%),oklch(.18 .008 60 / 85%),var(--ink))}
+.hero .w{position:relative;display:grid;gap:3rem;padding-top:3rem;padding-bottom:4rem}
+@media(min-width:640px){.hero .w{padding-top:4rem}}
+@media(min-width:1024px){.hero .w{grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);align-items:center;gap:2.5rem;padding-top:5rem;padding-bottom:6rem}}
+.pill{display:inline-flex;align-items:center;gap:.5rem;padding:.375rem 1rem;border:1px solid var(--line);border-radius:99px;background:var(--ink2);font-size:.875rem;font-weight:500;color:var(--on-m)}
+.pill i{width:.5rem;height:.5rem;border-radius:50%;background:var(--orange)}
+.hero h1{margin-top:1.5rem;font-size:2.5rem;line-height:1.25}
+.hero h1 span{display:block}.hero h1 .o{margin-top:.5rem;color:var(--orange)}
+@media(min-width:640px){.hero h1{font-size:3rem}}
+@media(min-width:1024px){.hero h1{font-size:3.75rem;line-height:1.2}}
+.hero .lead{margin-top:1.5rem;max-width:36rem;font-size:1.125rem;line-height:1.7;color:var(--on-m)}
+.cta{margin-top:2rem;display:grid;gap:.75rem}@media(min-width:640px){.cta{display:flex;flex-wrap:wrap}}
+.chips{margin-top:2rem;display:flex;flex-wrap:wrap;gap:.5rem}
+.chips li{padding:.5rem 1rem;border:1px solid var(--line);border-radius:99px;font-size:.875rem;color:var(--on-m)}
+
+/* frames */
+.bf{overflow:hidden;border:1px solid var(--line);border-radius:1rem;background:var(--ink2);box-shadow:var(--lift)}
+.bf .dots{display:flex;gap:.375rem;padding:.5rem .75rem;border-bottom:1px solid var(--line);direction:ltr}
+.bf .dots i{width:.625rem;height:.625rem;border-radius:50%;background:var(--ink3)}.bf .dots i:first-child{background:var(--orange)}
+.bf img{width:100%;height:auto;aspect-ratio:1600/1012;background:var(--ink2)}
+.pf{overflow:hidden;border:4px solid var(--ink);border-radius:1.75rem;background:var(--ink);box-shadow:var(--lift)}
+.pf img{width:100%;height:auto;aspect-ratio:640/1385;border-radius:1.4rem;background:var(--ink2)}
+.hv{position:relative;min-width:0;padding-bottom:2.5rem;padding-inline-start:1.5rem}
+@media(min-width:640px){.hv{padding-inline-start:2.5rem}}
+.hv .pf{position:absolute;bottom:0;inset-inline-start:0;width:30%;max-width:10rem;animation:fl 6s ease-in-out infinite}
+@keyframes fl{50%{transform:translateY(-10px)}}
+
+/* video */
+.vsec{padding-bottom:4rem}@media(min-width:640px){.vsec{padding-bottom:6rem}}
+.vsec .w{max-width:56rem}.ctr{text-align:center}
+.vbox{margin-top:2rem;position:relative;overflow:hidden;border:1px solid var(--line);border-radius:1.5rem;background:var(--ink2);box-shadow:var(--lift)}
+.vbox .fr{position:relative;aspect-ratio:16/9;width:100%}
+.vbox video,.vbox .cov{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;background:var(--ink)}
+.vbox video{object-fit:contain}
+.vbox .shade{position:absolute;inset:0;background:oklch(.18 .008 60 / 45%)}
+.vbox .pl{position:absolute;inset:0;display:grid;place-items:center}
+.pb{position:relative;display:grid;place-items:center;width:4rem;height:4rem;border-radius:50%;background:var(--orange);color:#fff;box-shadow:var(--glow);transition:transform .2s}
+.pb:hover{transform:scale(1.05)}.pb:active{transform:scale(.95)}
+.pb::before{content:"";position:absolute;inset:0;border-radius:50%;background:var(--orange);animation:ring 2s ease-out infinite;z-index:-1}
+.pb svg{width:1.75rem;height:1.75rem;fill:currentColor}
+@media(min-width:640px){.pb{width:5rem;height:5rem}.pb svg{width:2rem;height:2rem}}
+@keyframes ring{from{transform:scale(1);opacity:.55}to{transform:scale(1.9);opacity:0}}
+.vbox.on .cov,.vbox.on .shade,.vbox.on .pl{display:none}
+
+/* features */
+.fg{margin-top:2.5rem;display:grid;gap:1.25rem}@media(min-width:640px){.fg{grid-template-columns:1fr 1fr}}
+.fc{position:relative;height:100%;overflow:hidden;border:1px solid var(--bd);border-radius:1.5rem;background:var(--card);padding:1.5rem;transition:all .3s}
+@media(min-width:640px){.fc{padding:2rem}}
+.fc:hover{transform:translateY(-4px);border-color:oklch(.665 .185 42 / 60%);box-shadow:var(--lift)}
+.fc::before{content:"";position:absolute;inset-inline-end:-2.5rem;top:-2.5rem;width:7rem;height:7rem;border-radius:50%;background:oklch(.665 .185 42 / 10%);transition:transform .5s}
+.fc:hover::before{transform:scale(1.5)}
+.fi{position:relative;display:grid;place-items:center;width:3.5rem;height:3.5rem;border-radius:1rem;background:var(--ink);color:var(--orange)}.fi svg{width:1.75rem;height:1.75rem}
+.fc h3{position:relative;margin-top:1.25rem;font-size:1.5rem}
+.fc p{position:relative;margin-top:.5rem;color:var(--mut);line-height:1.7}
+.fc ul{position:relative;margin-top:1.25rem;display:flex;flex-wrap:wrap;gap:.5rem}
+.fc li{padding:.375rem .75rem;border-radius:99px;background:var(--sec);font-size:.875rem;font-weight:500}
+.rg{margin-top:1.25rem;display:grid;gap:1.25rem}@media(min-width:768px){.rg{grid-template-columns:repeat(3,1fr)}}
+.rc{height:100%;display:grid;grid-template-columns:auto minmax(0,1fr);gap:1rem;align-items:start;border:1px solid var(--bd);border-radius:1rem;background:var(--card);padding:1.25rem}
+.ri{display:grid;place-items:center;width:2.75rem;height:2.75rem;border-radius:.75rem;background:oklch(.665 .185 42 / 15%);color:var(--orange-d)}.ri svg{width:1.25rem;height:1.25rem}
+.rc h3{font-size:1rem}.rc p{margin-top:.25rem;font-size:.875rem;color:var(--mut);line-height:1.7}
+.strip{margin-top:1.25rem;display:grid;gap:1rem;border-radius:1.5rem;background:var(--ink);color:var(--on);padding:1.5rem}
+@media(min-width:640px){.strip{grid-template-columns:repeat(3,1fr);padding:2rem}}
+.si{display:grid;grid-template-columns:auto minmax(0,1fr);gap:.75rem;align-items:start}
+.si svg{width:1.5rem;height:1.5rem;margin-top:.125rem;color:var(--orange)}.si b{display:block}.si span{display:block;margin-top:.25rem;font-size:.875rem;color:var(--on-m)}
+
+/* screens */
+.scr{overflow:hidden}
+.tabs{display:flex;flex-wrap:wrap;justify-content:center;gap:.5rem}
+.tab{padding:.5rem 1rem;border:1px solid var(--line);border-radius:99px;background:var(--ink2);font-size:.875rem;font-weight:500;color:var(--on-m);transition:all .2s}
+.tab:hover{color:var(--on)}.tab:active{transform:scale(.95)}
+.tab[aria-selected=true]{background:var(--orange);border-color:var(--orange);color:#fff;box-shadow:var(--glow)}
+.note{margin-top:1rem;text-align:center;color:var(--on-m)}
+.big{margin:1.5rem auto 0;max-width:64rem}
+.big .bf{animation:pop .45s var(--ease)}
+@keyframes pop{from{opacity:0;transform:translateY(12px) scale(.985)}}
+.dtt{margin-top:3.5rem;text-align:center}.dtt h3{font-size:1.5rem}.dtt p{margin:.75rem auto 0;max-width:36rem;color:var(--on-m)}
+@media(min-width:640px){.dtt h3{font-size:1.875rem}}
+.phs{display:flex;gap:1.25rem;margin:2rem -1.25rem 0;padding:0 1.25rem 1rem;overflow-x:auto;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch}
+.phs figure{flex:none;width:62%;scroll-snap-align:center}
+.phs figcaption{margin-top:.75rem;text-align:center;font-size:.875rem;font-weight:500}
+@media(min-width:640px){.phs{display:grid;grid-template-columns:repeat(3,1fr);gap:2rem;overflow:visible;margin-inline:0;padding-inline:0}.phs figure{width:auto}}
+@media(min-width:768px){.phs{max-width:48rem;margin-inline:auto}}
+
+/* steps */
+.sg{margin-top:2.5rem;display:grid;gap:1.25rem}@media(min-width:768px){.sg{grid-template-columns:repeat(3,1fr)}}
+.sp{height:100%;border:1px solid var(--bd);border-radius:1.5rem;background:var(--card);padding:1.5rem}@media(min-width:640px){.sp{padding:2rem}}
+.sn{display:grid;place-items:center;width:3.5rem;height:3.5rem;border-radius:3.5rem 3.5rem 0 3.5rem;background:var(--orange);color:#fff;font-size:1.5rem;font-weight:700}
+.sp h3{margin-top:1.25rem;font-size:1.25rem}.sp p{margin-top:.5rem;color:var(--mut);line-height:1.7}
+
+/* subscribe */
+#subscribe{border-top:1px solid var(--bd);padding-block:4rem 5rem}@media(min-width:640px){#subscribe{padding-block:6rem 7rem}}
+.mk{width:3.5rem;height:3.5rem;margin-inline:auto}
+.plans{margin-top:2.5rem;display:grid;gap:1.25rem}@media(min-width:768px){.plans{grid-template-columns:repeat(3,1fr)}}
+.plan{display:flex;flex-direction:column;width:100%;padding:1.5rem;border:2px solid var(--bd);border-radius:1.5rem;background:var(--card);color:var(--tx);transition:all .3s;text-align:start}
+@media(min-width:640px){.plan{padding:1.75rem}}
+.plan:hover{transform:translateY(-4px);border-color:oklch(.665 .185 42 / 60%)}.plan:active{transform:scale(.98)}
+.plan.sel{border-color:var(--orange);background:var(--ink);color:var(--on);box-shadow:var(--lift)}
+@media(min-width:768px){.plan.sel{transform:translateY(-8px)}}
+.plan .t{display:flex;align-items:center;justify-content:space-between;gap:.75rem;font-size:1.25rem;font-weight:700}
+.plan .ck{display:grid;place-items:center;width:1.75rem;height:1.75rem;flex:none;border:2px solid var(--bd);border-radius:50%;color:transparent}
+.plan .ck svg{width:1rem;height:1rem}
+.plan.sel .ck{border-color:var(--orange);background:var(--orange);color:#fff}
+.plan .pr{margin-top:1.25rem;display:flex;align-items:baseline;gap:.5rem}
+.plan .pr b{font-size:3rem;line-height:1;font-weight:700;letter-spacing:-.02em}
+.plan .pr span{color:var(--mut)}.plan.sel .pr span{color:var(--on-m)}
+.plan .hr{margin-block:1.5rem;height:1px;background:var(--bd)}.plan.sel .hr{background:var(--line)}
+.plan .ft{display:flex;flex-direction:column;gap:.75rem}
+.plan .ft span{display:flex;align-items:center;gap:.75rem;font-weight:600}
+.plan .ft svg{width:1.25rem;height:1.25rem;flex:none;color:var(--orange)}
+.plan .go{margin-top:1.75rem;display:flex;align-items:center;justify-content:center;height:3rem;border-radius:.75rem;background:var(--sec);color:var(--ink);font-weight:600;transition:all .2s}
+.plan:hover .go{background:var(--ink);color:var(--on)}
+.plan.sel .go,.plan.sel:hover .go{background:var(--orange);color:#fff}
+.form{max-width:36rem;margin:2.5rem auto 0;padding:1.25rem;border:1px solid var(--bd);border-radius:1.5rem;background:var(--card);box-shadow:var(--lift)}
+@media(min-width:640px){.form{padding:2rem}}
+.form h3{font-size:1.5rem}.form>p,.form form>p{margin-top:.5rem;color:var(--mut)}
+.fl{margin-top:1.5rem;display:grid;gap:1rem}
+.fl label{display:block;font-size:.875rem;font-weight:600}
+.inp{display:block;width:100%;min-width:0;height:3.25rem;margin-top:.5rem;padding-inline:1rem;border:1px solid var(--inp);border-radius:.75rem;background:var(--card);font-size:16px;font-weight:400;outline:0;transition:all .2s}
+.inp::placeholder{color:oklch(.44 .01 60 / 70%)}
+.inp:focus{border-color:var(--orange);box-shadow:0 0 0 3px oklch(.665 .185 42 / 40%)}
+.inp.bad{border-color:var(--bad)}
+.er{display:block;margin-top:.375rem;font-size:.875rem;font-weight:400;color:var(--bad)}.er:empty{display:none}
+.chosen{margin-top:1.25rem;display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:.75rem;padding:.75rem 1rem;border-radius:.75rem;background:var(--sec);font-size:.875rem}
+.chosen span:first-child{color:var(--mut)}.chosen b{font-weight:600;color:var(--tx)}.chosen span:last-child{font-weight:700;white-space:nowrap}
+.send{margin-top:1.25rem;display:flex;align-items:center;justify-content:center;gap:.65rem;width:100%;height:3.5rem;border-radius:.75rem;background:var(--orange);color:#fff;font-size:1.125rem;font-weight:700;box-shadow:var(--glow);transition:all .2s}
+.send:hover{background:var(--orange-d)}.send:active{transform:scale(.98)}.send svg{width:1.25rem;height:1.25rem;transform:scaleX(-1)}
+.sent{margin-top:1rem;padding:.75rem 1rem;border-radius:.75rem;background:var(--sec);font-size:.875rem}.sent[hidden]{display:none}
+.sent a{font-weight:600;color:var(--orange-d);text-decoration:underline}
+
+/* footer */
+footer{position:relative;overflow:hidden;background:var(--ink);color:var(--on)}
+footer .pat{opacity:.4;-webkit-mask-image:none;mask-image:none}
+footer .veil{background:oklch(.18 .008 60 / 80%)}
+.fw{position:relative;display:flex;flex-direction:column;align-items:center;gap:1rem;text-align:center;padding:3rem 1.25rem 7rem;max-width:72rem;margin-inline:auto}
+@media(min-width:768px){.fw{padding-bottom:3rem}}
+.fw p{max-width:28rem;color:var(--on-m)}.fw small{font-size:.875rem;color:var(--on-m)}
+.obar{position:relative;height:.5rem;background:var(--orange)}
+
+/* sticky mobile */
+.bar{position:fixed;inset-inline:0;bottom:0;z-index:40;padding:.75rem .75rem calc(.75rem + env(safe-area-inset-bottom));border-top:1px solid var(--line);background:oklch(.18 .008 60 / 95%);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);transform:translateY(100%);transition:transform .3s}
+.bar.on{transform:none}
+.bar a{display:flex;align-items:center;justify-content:center;gap:.5rem;height:3.25rem;border-radius:.75rem;background:var(--orange);color:#fff;font-size:1rem;font-weight:700;box-shadow:var(--glow)}
+.bar svg{width:1.25rem;height:1.25rem}
+@media(min-width:768px){.bar{display:none}}
+
+/* reveal */
+.rv{opacity:0;transform:translateY(24px);transition:opacity .7s var(--ease),transform .7s var(--ease);transition-delay:var(--d,0ms)}
+.rv.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="mark" viewBox="0 0 98 100"><path d="M44.5 52.5V10.5A42 42 0 0 0 2.5 52.5Z" fill="var(--mk,#fff)"/><path d="M44.5 55.5H2.5A42 42 0 0 0 44.5 97.5Z" fill="var(--mk,#fff)"/><path d="M47.5 55.5V97.5A42 42 0 0 0 89.5 55.5Z" fill="var(--mk,#fff)"/><path d="M53 45H95A42 42 0 0 0 53 3Z" fill="#EA5F2A"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M19 12H5m6-6l-6 6 6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-play" viewBox="0 0 24 24"><path d="M7 4.5v15a1 1 0 0 0 1.5.9l12-7.500a1 1 0 0 0 0-1.700l-12-7.500A1 1 0 0 0 7 4.5z"/></symbol>
+  <symbol id="i-chk" viewBox="0 0 24 24"><path d="M5 12.500l4.500 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-send" viewBox="0 0 24 24"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4z" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-calc" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="2" width="16" height="20" rx="2"/><path d="M8 6h8M8 10h.01M12 10h.01M16 10h.01M8 14h.01M12 14h.01M16 14h.01M8 18h.01M12 18h.01M16 18h.01"/></g></symbol>
+  <symbol id="i-truck" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 6h11v10H2zM13 9h4l4 3v4h-8z"/><circle cx="6.500" cy="18" r="2"/><circle cx="17" cy="18" r="2"/></g></symbol>
+  <symbol id="i-rec" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h12v18l-3-2-3 2-3-2-3 2z"/><path d="M9 8h6M9 12h6"/></g></symbol>
+  <symbol id="i-box" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 8l-9-5-9 5v8l9 5 9-5z"/><path d="M3 8l9 5 9-5M12 13v8"/></g></symbol>
+  <symbol id="i-users" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.500"/><path d="M2.500 20c.5-4 3-6 6.5-6s6 2 6.5 6"/><path d="M16 4.5a3.500 3.5 0 0 1 0 7M18 14c2 .6 3.2 2.5 3.5 6"/></g></symbol>
+  <symbol id="i-shield" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 3v6c0 5-3.500 8-8 9-4.500-1-8-4-8-9V6z"/><path d="M9 12l2 2 4-4"/></g></symbol>
+  <symbol id="i-file" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h4"/></g></symbol>
+  <symbol id="i-dev" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="14" height="10" rx="1.500"/><path d="M6 18h6M9 14v4"/><rect x="17" y="8" width="5" height="11" rx="1.500"/></g></symbol>
+  <symbol id="i-badge" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l2.400 1.8 3-.1 .9 2.9 2.4 1.8-1 2.8 1 2.8-2.400 1.8-.9 2.9-3-.1L12 22l-2.400-1.800-3 .1-.9-2.900L3.300 15.600l1-2.800-1-2.800 2.4-1.800.9-2.900 3 .1z"/><path d="M9 12l2 2 4-4"/></g></symbol>
+  <symbol id="i-wallet" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 7V5a2 2 0 0 0-2-2H5a2 2 0 0 0 0 4h15v14a1 1 0 0 1-1 1H5a2 2 0 0 1-2-2V5"/><path d="M16 13h.01"/></g></symbol>
+</svg>
+
+<header class="hdr">
+  <div class="w">
+    <a class="logo" href="#top" aria-label="قطافي"><svg><use href="#mark"/></svg><b>قطافي</b></a>
+    <nav class="nav" aria-label="التنقل"><a href="#video">الفيديو</a><a href="#features">المزايا</a><a href="#screens">الواجهات</a><a href="#how">كيف تبدأ</a></nav>
+    <a class="hb" href="#subscribe">اشترك الآن</a>
+  </div>
+</header>
+
+<main>
+<!-- HERO -->
+<section id="top" class="ink hero">
+  <div class="pat" aria-hidden="true"></div><div class="veil"></div>
+  <div class="w">
+    <div style="min-width:0">
+      <div class="rv"><span class="pill"><i></i>نظام ذكي لإدارة الأعمال والمؤسسات والفروع</span></div>
+      <h1 class="rv" style="--d:80ms"><span>كم بعنا؟</span><span>كم اشترينا؟</span><span>كم لنا؟</span><span>كم علينا؟</span><span class="o">الجواب في شاشة واحدة.</span></h1>
+      <p class="lead rv" style="--d:160ms">قطافي يجمع مبيعاتك ومخزونك وعملاءك وسائقيك في مكان واحد: أرقام واضحة وخطوات قليلة، على الجوال والكمبيوتر.</p>
+      <div class="cta rv" style="--d:240ms">
+        <a class="btn btn-p" href="#subscribe">اشترك الآن<svg><use href="#i-arrow"/></svg></a>
+        <a class="btn btn-g" href="#video"><svg><use href="#i-play"/></svg>شاهد الفيديو</a>
+      </div>
+      <ul class="chips rv" style="--d:320ms"><li>المبيعات والفواتير</li><li>المخزون</li><li>العملاء</li><li>السائقون والرواتب</li></ul>
+    </div>
+    <div class="hv rv" style="--d:200ms">
+      <div class="bf"><div class="dots"><i></i><i></i><i></i></div><img data-s="dashboard" alt="لوحة التحكم الرئيسية في نظام قطافي" width="1600" height="1012" fetchpriority="high"></div>
+      <div class="pf"><img data-s="driver-home" alt="تطبيق السائق في نظام قطافي" width="640" height="1385"></div>
+    </div>
+  </div>
+</section>
+
+<!-- VIDEO -->
+<section id="video" class="ink vsec">
+  <div class="w">
+    <div class="ctr rv"><p class="kick">دقيقة تشرح كل شيء</p><h2 class="h2">شاهد قطافي وهو يعمل</h2></div>
+    <div class="vbox rv" id="vbox" style="--d:120ms">
+      <div class="fr">
+        <video id="v" preload="none" playsinline controlslist="nodownload" poster="assets/poster.jpg"><source src="assets/qatafi_ad.mp4" type="video/mp4"></video>
+        <img class="cov" src="assets/poster.jpg" alt="غلاف الفيديو التعريفي لنظام قطافي" loading="lazy">
+        <div class="shade"></div>
+        <div class="pl"><button class="pb" id="pbtn" type="button" aria-label="تشغيل الفيديو التعريفي"><svg><use href="#i-play"/></svg></button></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FEATURES -->
+<section id="features" class="pad">
+  <div class="w">
+    <div class="rv" style="max-width:42rem"><p class="kick">ماذا يدير قطافي؟</p><h2 class="h2">كل ما يشغل بالك في منشأتك، مرتّب أمامك.</h2><p class="sub">مصمم لمباسط مواد البناء والمؤسسات ذات الفروع، ونتكلم بلغة التاجر: بعنا، اشترينا، علينا، لنا.</p></div>
+    <div class="fg">
+      <div class="rv"><article class="fc"><span class="fi"><svg><use href="#i-rec"/></svg></span><h3>المبيعات والفواتير</h3><p>فاتورة ضريبية في خطوات قليلة، وتعرف فورًا المدفوع والآجل والمتبقي.</p><ul><li>فواتير بيع وشراء</li><li>خصم على الفاتورة</li><li>تقارير مبيعات</li></ul></article></div>
+      <div class="rv" style="--d:90ms"><article class="fc"><span class="fi"><svg><use href="#i-box"/></svg></span><h3>المخزون</h3><p>كل منتج بكميته وسعر شرائه وبيعه، فلا تبيع ما ليس عندك.</p><ul><li>إدارة المنتجات</li><li>أسعار البيع والشراء</li><li>متابعة الكميات</li></ul></article></div>
+      <div class="rv" style="--d:180ms"><article class="fc"><span class="fi"><svg><use href="#i-users"/></svg></span><h3>العملاء</h3><p>حساب كل عميل واضح: كم اشترى، كم دفع، وكم بقي عليه.</p><ul><li>ملف لكل عميل</li><li>كشف حساب</li><li>إحصاءات العملاء</li></ul></article></div>
+      <div class="rv" style="--d:270ms"><article class="fc"><span class="fi"><svg><use href="#i-truck"/></svg></span><h3>السائقون والرواتب</h3><p>السائق يسلّم ويوثّق من جواله، وأنت تعتمد تقريره وتحسب راتبه.</p><ul><li>مهام التسليم</li><li>تقرير يومي للاعتماد</li><li>رواتب وسحوبات</li></ul></article></div>
+    </div>
+    <div class="rg">
+      <div class="rv"><div class="rc"><span class="ri"><svg><use href="#i-shield"/></svg></span><div><h3>مالك المنشأة</h3><p>يرى الصورة كاملة ويتحكم بالصلاحيات.</p></div></div></div>
+      <div class="rv" style="--d:90ms"><div class="rc"><span class="ri"><svg><use href="#i-file"/></svg></span><div><h3>المحاسب</h3><p>يصدر الفواتير ويتابع المصروفات والتحصيل.</p></div></div></div>
+      <div class="rv" style="--d:180ms"><div class="rc"><span class="ri"><svg><use href="#i-truck"/></svg></span><div><h3>السائق</h3><p>يستلم مهامه ويرسل تقرير يومه من الجوال.</p></div></div></div>
+    </div>
+    <div class="strip rv">
+      <div class="si"><svg><use href="#i-dev"/></svg><div><b>جوال وكمبيوتر</b><span>نفس النظام على كل شاشاتك.</span></div></div>
+      <div class="si"><svg><use href="#i-badge"/></svg><div><b>صلاحيات لكل مستخدم</b><span>كل موظف يرى ما يخصه فقط.</span></div></div>
+      <div class="si"><svg><use href="#i-wallet"/></svg><div><b>مصروفات ورواتب</b><span>تعرف أين ذهب كل ريال.</span></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- SCREENS -->
+<section id="screens" class="ink scr pad">
+  <div class="w">
+    <div class="ctr rv" style="max-width:42rem;margin-inline:auto"><p class="kick">من داخل النظام</p><h2 class="h2">شاهد الواجهات بنفسك</h2><p class="sub">اضغط على أي قسم لترى شاشته الحقيقية.</p></div>
+    <div class="rv" style="margin-top:2rem;--d:120ms">
+      <div class="tabs" role="tablist" aria-label="شاشات النظام" id="tabs"></div>
+      <p class="note" id="note"></p>
+      <div class="big" id="big"></div>
+    </div>
+    <div class="dtt rv"><h3>وللسائق تطبيقه على الجوال</h3><p>يستلم مهامه، يوثّق التسليم بالصورة، يرسل تقرير يومه، ويتابع راتبه.</p></div>
+    <div class="phs rv">
+      <figure><div class="pf"><img data-s="driver-home" alt="تطبيق السائق: مهام التسليم" loading="lazy" width="640" height="1385"></div><figcaption>مهام التسليم</figcaption></figure>
+      <figure><div class="pf"><img data-s="driver-report" alt="تطبيق السائق: تقرير اليوم" loading="lazy" width="640" height="1385"></div><figcaption>تقرير اليوم</figcaption></figure>
+      <figure><div class="pf"><img data-s="driver-account" alt="تطبيق السائق: الراتب والسحوبات" loading="lazy" width="640" height="1385"></div><figcaption>الراتب والسحوبات</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<!-- HOW -->
+<section id="how" class="pad">
+  <div class="w">
+    <div class="rv" style="max-width:42rem"><p class="kick">كيف تبدأ؟</p><h2 class="h2">ثلاث خطوات وتبدأ العمل.</h2></div>
+    <ol class="sg">
+      <li class="rv"><div class="sp"><span class="sn">1</span><h3>أرسل طلبك</h3><p>اختر خطتك واكتب اسمك ورقمك، ويصلنا الطلب على الواتساب.</p></div></li>
+      <li class="rv" style="--d:110ms"><div class="sp"><span class="sn">2</span><h3>نوثّق منشأتك</h3><p>نفعّل حساب منشأتك ونحدد عقدك وعدد المستخدمين.</p></div></li>
+      <li class="rv" style="--d:220ms"><div class="sp"><span class="sn">3</span><h3>أضف فريقك وابدأ</h3><p>أدخل محاسبيك وسائقيك برمز المنشأة وابدأ البيع.</p></div></li>
+    </ol>
+  </div>
+</section>
+
+<!-- SUBSCRIBE -->
+<section id="subscribe">
+  <div class="w">
+    <div class="ctr rv" style="max-width:42rem;margin-inline:auto"><svg class="mk" style="--mk:#14110F"><use href="#mark"/></svg><h2 class="h2" style="margin-top:1.25rem">اختر خطتك وابدأ مع قطافي</h2><p class="sub">النظام نفسه في كل الخطط، والفرق في عدد المحاسبين والسائقين.</p></div>
+    <div class="plans rv" id="plans" style="--d:120ms"></div>
+
+    <div class="form rv" id="request-form">
+      <form id="f" novalidate>
+        <h3>أرسل طلب الاشتراك</h3>
+        <p>اكتب بياناتك واضغط إرسال، يصلنا طلبك على الواتساب مباشرة.</p>
+        <div class="fl">
+          <label>الاسم<input class="inp" id="name" type="text" autocomplete="name" maxlength="80" placeholder="مثال: سعد المالك"><span class="er" id="e-name"></span></label>
+          <label>اسم المنشأة<input class="inp" id="biz" type="text" autocomplete="organization" maxlength="100" placeholder="مثال: مبسط الرياض"><span class="er" id="e-biz"></span></label>
+          <label>رقم الجوال<input class="inp" id="phone" type="tel" inputmode="tel" autocomplete="tel" dir="ltr" maxlength="18" placeholder="05XXXXXXXX" style="text-align:right"><span class="er" id="e-phone"></span></label>
+        </div>
+        <div class="chosen"><span>الخطة المختارة: <b id="cn"></b></span><span id="cp"></span></div>
+        <button class="send" type="submit"><svg><use href="#i-send"/></svg>إرسال عبر الواتساب</button>
+        <p class="sent" id="sent" role="status" hidden>تم تجهيز طلبك وفتح الواتساب. إذا لم يُفتح، <a id="wa" href="#" target="_blank" rel="noopener noreferrer">اضغط هنا</a>.</p>
+      </form>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="pat" aria-hidden="true"></div><div class="veil"></div>
+  <div class="fw">
+    <span class="logo"><svg><use href="#mark"/></svg><b>قطافي</b></span>
+    <p>نظام ذكي لإدارة الأعمال والمؤسسات والفروع.</p>
+    <small>© <span id="yr">2026</span> قطافي. جميع الحقوق محفوظة.</small>
+  </div>
+  <div class="obar"></div>
+</footer>
+
+<div class="bar" id="bar"><a href="#subscribe" tabindex="-1">اشترك الآن<svg><use href="#i-arrow"/></svg></a></div>
+
+<script>
+/* ===== إعدادات ===== */
+const WHATSAPP_NUMBER = "966542066542";
+const PLANS = [
+  {id:"basic", name:"الأساسية", price:99,  acc:"2 محاسبين", drv:"4 سائقين"},
+  {id:"bronze",name:"البرونزية",price:150, acc:"4 محاسبين", drv:"8 سائقين"},
+  {id:"gold",  name:"الذهبية",  price:200, acc:"6 محاسبين", drv:"14 سائقًا"}
+];
+/* لقطات الشاشة: تُحمَّل من assets/screens/<الاسم>.webp إن وُجدت،
+   وإلا من صفحة لوفابل المنشورة (احتياطي). لتصبح الصفحة مستقلة تمامًا
+   حمّل الصور من لوفابل وضعها في assets/screens/ بنفس الأسماء. */
+const LV = "https://bright-enterprise-onboard.lovable.app/__l5e/assets-v1/";
+const SHOTS = {
+  "dashboard":     ["5b7b22e7-7aae-4d90-8693-162e199e3ffb","screen-dashboard.webp"],
+  "invoices":      ["b62a9df2-e500-4a7d-8157-9888fd590f73","screen-invoices.webp"],
+  "products":      ["e35ab39a-46bf-4f2e-92e5-de6202d74cb3","screen-products.webp"],
+  "salaries":      ["543ec759-415f-48b0-b253-e7e9169731d9","screen-salaries.webp"],
+  "sales-report":  ["412c2641-dc91-424f-83fc-4afcf51b9ca1","screen-sales-report.webp"],
+  "driver-home":   ["fb91e0df-f0d1-4b84-9f2d-f65f535d7b4e","driver-home.webp"],
+  "driver-report": ["ddcac17c-4139-4639-a174-fddeff7500fd","driver-report.webp"],
+  "driver-account":["9147077c-1606-4846-8d1f-58dc038378a2","driver-account.webp"]
+};
+const SCREENS = [
+  {k:"dashboard",    label:"اللوحة الرئيسية",   note:"أرقام اليوم كلها أمامك من أول نظرة."},
+  {k:"invoices",     label:"الفواتير",           note:"كل فاتورة بحالتها: مدفوعة، جزئية، أو آجلة."},
+  {k:"products",     label:"المنتجات والمخزون",  note:"أسعار البيع والشراء والكميات في جدول واحد."},
+  {k:"salaries",     label:"الرواتب",            note:"الراتب والسحوبات والصافي لكل موظف."},
+  {k:"sales-report", label:"تقرير المبيعات",     note:"كم بعنا وكم حصّلنا وكم بقي لنا."}
+];
+/* ==================== */
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+$("#yr").textContent=new Date().getFullYear();
+const shot=(img,k)=>{const [id,f]=SHOTS[k];img.onerror=()=>{img.onerror=null;img.src=LV+id+"/"+f};img.src="assets/screens/"+f};
+$$("img[data-s]").forEach(i=>shot(i,i.dataset.s));
+
+/* reveal */
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}}),{threshold:.12});
+$$(".rv").forEach(el=>io.observe(el));
+
+/* screens tabs */
+const tabs=$("#tabs"),big=$("#big"),note=$("#note");
+SCREENS.forEach((s,i)=>{const b=document.createElement("button");b.type="button";b.className="tab";b.role="tab";b.textContent=s.label;b.onclick=()=>show(i);tabs.appendChild(b)});
+function show(i){
+  const s=SCREENS[i];
+  [...tabs.children].forEach((b,j)=>b.setAttribute("aria-selected",j===i));
+  note.textContent=s.note;
+  big.innerHTML='<div class="bf"><div class="dots"><i></i><i></i><i></i></div><img alt="" width="1600" height="1012"></div>';
+  const img=big.querySelector("img");img.alt="شاشة "+s.label+" في نظام قطافي";shot(img,s.k);
+}
+show(0);
+
+/* video */
+const vb=$("#vbox"),v=$("#v");
+$("#pbtn").onclick=()=>{vb.classList.add("on");v.controls=true;v.play().catch(()=>vb.classList.remove("on"))};
+v.addEventListener("ended",()=>{vb.classList.remove("on");v.controls=false;v.load()});
+
+/* plans */
+let planId="bronze";
+const pl=$("#plans");
+function drawPlans(){
+  pl.innerHTML=PLANS.map(p=>{const sel=p.id===planId;return `<button type="button" class="plan${sel?" sel":""}" aria-pressed="${sel}" data-id="${p.id}">
+    <span class="t"><span>الخطة ${p.name}</span><span class="ck"><svg><use href="#i-chk"/></svg></span></span>
+    <span class="pr"><b>${p.price}</b><span>ريال / شهريًا</span></span><span class="hr"></span>
+    <span class="ft"><span><svg><use href="#i-calc"/></svg>${p.acc}</span><span><svg><use href="#i-truck"/></svg>${p.drv}</span></span>
+    <span class="go">${sel?"الخطة المختارة":"اختر هذه الخطة"}</span></button>`}).join("");
+  const p=PLANS.find(x=>x.id===planId);$("#cn").textContent=p.name;$("#cp").textContent=p.price+" ريال / شهريًا";
+}
+pl.addEventListener("click",e=>{const b=e.target.closest(".plan");if(!b)return;planId=b.dataset.id;drawPlans();$("#request-form").scrollIntoView({behavior:"smooth",block:"center"})});
+drawPlans();
+
+/* form -> WhatsApp */
+$("#f").addEventListener("submit",e=>{
+  e.preventDefault();
+  const name=$("#name").value.trim(),biz=$("#biz").value.trim(),ph=$("#phone").value.trim();
+  const digits=ph.replace(/[\u0660-\u0669]/g,c=>c.charCodeAt(0)-1632).replace(/\D/g,"");
+  const er={name:name.length<2?"اكتب اسمك":"",biz:biz.length<2?"اكتب اسم المنشأة":"",phone:(!/^\+?[0-9\u0660-\u0669\s-]{9,18}$/.test(ph)||digits.length<9||digits.length>15)?"اكتب رقم جوال صحيحًا":""};
+  [["name","name"],["biz","biz"],["phone","phone"]].forEach(([k,id])=>{$("#e-"+id).textContent=er[k];$("#"+id).classList.toggle("bad",!!er[k])});
+  const first=["name","biz","phone"].find(k=>er[k]);if(first){$("#"+first).focus();return}
+  const p=PLANS.find(x=>x.id===planId);
+  const msg=["السلام عليكم،",`أنا ${name} من ${biz}، وأرغب بالاشتراك في نظام قطافي.`,`الخطة: ${p.name} — ${p.price} ريال شهريًا (${p.acc} و${p.drv}).`,`رقم الجوال: ${ph}`].join("\n");
+  const url=`https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(msg)}`;
+  $("#wa").href=url;$("#sent").hidden=false;
+  window.open(url,"_blank","noopener,noreferrer")||(location.href=url);
+});
+
+/* sticky bar: يظهر بعد الهيرو ويختفي عند قسم الاشتراك */
+const bar=$("#bar"),vis={hero:true,sub:false};
+const io2=new IntersectionObserver(es=>{es.forEach(e=>{if(e.target.id==="top")vis.hero=e.isIntersecting;else vis.sub=e.isIntersecting});const on=!vis.hero&&!vis.sub;bar.classList.toggle("on",on);bar.firstElementChild.tabIndex=on?0:-1},{threshold:.05});
+io2.observe($("#top"));io2.observe($("#subscribe"));
+</script>
+</body>
+</html>
